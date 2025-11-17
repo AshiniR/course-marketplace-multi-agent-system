@@ -1,0 +1,12 @@
+{
+  "coordinator_info": {
+    "name": "Course Marketplace Coordinator",
+    "description": "Coordinates requests between users and resource agents",
+    "resource_agents": [
+      "coursera",
+      "udemy",
+      "udacity",
+      "online_teacher"
+    ]
+  }
+}

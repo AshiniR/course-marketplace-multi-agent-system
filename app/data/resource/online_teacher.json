@@ -1,0 +1,60 @@
+{
+  "provider": "Online Teacher",
+  "courses": [
+    {
+      "id": 1,
+      "name": "One-on-One Python Tutoring",
+      "field": "Technology",
+      "sub_field": "Programming",
+      "level": "beginner",
+      "course_type": "tutoring",
+      "duration": "1-3 months",
+      "budget": "20000-50000",
+      "description": "Personalized Python programming lessons"
+    },
+    {
+      "id": 2,
+      "name": "Math Tutoring for Students",
+      "field": "Education",
+      "sub_field": "Mathematics",
+      "level": "beginner",
+      "course_type": "tutoring",
+      "duration": "1-3 months",
+      "budget": "5000-20000",
+      "description": "High school and college level math tutoring"
+    },
+    {
+      "id": 3,
+      "name": "English Language Coaching",
+      "field": "Education",
+      "sub_field": "Languages",
+      "level": "intermediate",
+      "course_type": "tutoring",
+      "duration": "1-3 months",
+      "budget": "20000-50000",
+      "description": "Improve English speaking and writing skills"
+    },
+    {
+      "id": 4,
+      "name": "Data Science Mentorship",
+      "field": "Technology",
+      "sub_field": "Data Science",
+      "level": "intermediate",
+      "course_type": "mentorship",
+      "duration": "3-6 months",
+      "budget": "50000-100000",
+      "description": "Personal mentorship for data science career"
+    },
+    {
+      "id": 5,
+      "name": "UI/UX Design Coaching",
+      "field": "Design",
+      "sub_field": "UI/UX",
+      "level": "beginner",
+      "course_type": "tutoring",
+      "duration": "1-3 months",
+      "budget": "20000-50000",
+      "description": "Learn UI/UX design principles and tools"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "provider": "Coursera",
+  "courses": [
+    {
+      "id": 1,
+      "name": "Machine Learning Specialization",
+      "field": "Technology",
+      "sub_field": "Artificial Intelligence",
+      "level": "intermediate",
+      "course_type": "specialization",
+      "duration": "3-6 months",
+      "budget": "20000-50000",
+      "description": "Comprehensive ML course covering supervised and unsupervised learning"
+    },
+    {
+      "id": 2,
+      "name": "Python for Everybody",
+      "field": "Technology",
+      "sub_field": "Programming",
+      "level": "beginner",
+      "course_type": "specialization",
+      "duration": "1-3 months",
+      "budget": "free",
+      "description": "Learn Python programming from scratch"
+    },
+    {
+      "id": 3,
+      "name": "Deep Learning Specialization",
+      "field": "Technology",
+      "sub_field": "Artificial Intelligence",
+      "level": "expert",
+      "course_type": "specialization",
+      "duration": "3-6 months",
+      "budget": "50000-100000",
+      "description": "Advanced neural networks and deep learning techniques"
+    },
+    {
+      "id": 4,
+      "name": "Financial Markets",
+      "field": "Business",
+      "sub_field": "Finance",
+      "level": "beginner",
+      "course_type": "course",
+      "duration": "1-3 months",
+      "budget": "free",
+      "description": "Introduction to financial markets and instruments"
+    },
+    {
+      "id": 5,
+      "name": "Digital Marketing Specialization",
+      "field": "Business",
+      "sub_field": "Marketing",
+      "level": "intermediate",
+      "course_type": "specialization",
+      "duration": "3-6 months",
+      "budget": "20000-50000",
+      "description": "Master digital marketing strategies and tools"
+    }
+  ]
+}

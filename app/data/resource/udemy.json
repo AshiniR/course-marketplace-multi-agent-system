@@ -1,0 +1,60 @@
+{
+  "provider": "Udemy",
+  "courses": [
+    {
+      "id": 1,
+      "name": "Complete Web Development Bootcamp",
+      "field": "Technology",
+      "sub_field": "Web Development",
+      "level": "beginner",
+      "course_type": "bootcamp",
+      "duration": "3-6 months",
+      "budget": "5000-20000",
+      "description": "Full-stack web development from HTML to deployment"
+    },
+    {
+      "id": 2,
+      "name": "AWS Certified Solutions Architect",
+      "field": "Technology",
+      "sub_field": "Cloud Computing",
+      "level": "intermediate",
+      "course_type": "certification",
+      "duration": "1-3 months",
+      "budget": "5000-20000",
+      "description": "Prepare for AWS certification exam"
+    },
+    {
+      "id": 3,
+      "name": "Data Science and Machine Learning",
+      "field": "Technology",
+      "sub_field": "Data Science",
+      "level": "intermediate",
+      "course_type": "course",
+      "duration": "3-6 months",
+      "budget": "5000-20000",
+      "description": "Learn data science with Python and ML algorithms"
+    },
+    {
+      "id": 4,
+      "name": "Graphic Design Masterclass",
+      "field": "Design",
+      "sub_field": "Graphic Design",
+      "level": "beginner",
+      "course_type": "course",
+      "duration": "1-3 months",
+      "budget": "5000-20000",
+      "description": "Learn Photoshop, Illustrator, and design principles"
+    },
+    {
+      "id": 5,
+      "name": "Advanced JavaScript Concepts",
+      "field": "Technology",
+      "sub_field": "Programming",
+      "level": "expert",
+      "course_type": "course",
+      "duration": "1-3 months",
+      "budget": "5000-20000",
+      "description": "Master closures, prototypes, and async programming"
+    }
+  ]
+}

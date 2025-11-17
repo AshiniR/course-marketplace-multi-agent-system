@@ -1,0 +1,60 @@
+{
+  "provider": "Udacity",
+  "courses": [
+    {
+      "id": 1,
+      "name": "AI Programming with Python Nanodegree",
+      "field": "Technology",
+      "sub_field": "Artificial Intelligence",
+      "level": "intermediate",
+      "course_type": "nanodegree",
+      "duration": "3-6 months",
+      "budget": "100000-200000",
+      "description": "Learn AI fundamentals with Python programming"
+    },
+    {
+      "id": 2,
+      "name": "Self-Driving Car Engineer Nanodegree",
+      "field": "Technology",
+      "sub_field": "Autonomous Systems",
+      "level": "expert",
+      "course_type": "nanodegree",
+      "duration": "6+ months",
+      "budget": "200000+",
+      "description": "Build autonomous vehicle systems"
+    },
+    {
+      "id": 3,
+      "name": "Data Structures and Algorithms",
+      "field": "Technology",
+      "sub_field": "Computer Science",
+      "level": "intermediate",
+      "course_type": "nanodegree",
+      "duration": "3-6 months",
+      "budget": "100000-200000",
+      "description": "Master DSA for technical interviews"
+    },
+    {
+      "id": 4,
+      "name": "Full Stack Web Developer Nanodegree",
+      "field": "Technology",
+      "sub_field": "Web Development",
+      "level": "intermediate",
+      "course_type": "nanodegree",
+      "duration": "3-6 months",
+      "budget": "100000-200000",
+      "description": "Become a full-stack web developer"
+    },
+    {
+      "id": 5,
+      "name": "Business Analytics Nanodegree",
+      "field": "Business",
+      "sub_field": "Analytics",
+      "level": "beginner",
+      "course_type": "nanodegree",
+      "duration": "3-6 months",
+      "budget": "50000-100000",
+      "description": "Learn business analytics and data visualization"
+    }
+  ]
+}
